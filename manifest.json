@@ -5,12 +5,9 @@
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#D32F2F",
-  "theme_color": "#D32F2F",  "background_color": "#D32F2F",
   "theme_color": "#D32F2F",
   "orientation": "portrait",
   "id": "/Lana-calen/",
-  "icons": [
-
   "icons": [
     {
       "src": "icon-192.png",
