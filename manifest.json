@@ -1,0 +1,16 @@
+{
+  "name": "Новогодний календарь на декабрь",
+  "short_name": "Календарь",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#C41E1E",
+  "theme_color": "#C41E1E",
+  "icons": [
+    {
+      "src": "icon.jpeg",
+      "sizes": "2048x2048",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
